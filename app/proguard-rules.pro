@@ -1,0 +1,4 @@
+-keep class com.geospend.model.** { *; }
+-keep class com.geospend.db.** { *; }
+-keep class com.geospend.service.** { *; }
+-keepattributes *Annotation*

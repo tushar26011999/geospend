@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.geospend.app-mergeDebugResources-44:/layout/activity_main.xml",
+        "source": "com.geospend.app-main-47:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.geospend.app-mergeDebugResources-44:/layout/item_payment.xml",
+        "source": "com.geospend.app-main-47:/layout/item_payment.xml"
+    }
+]
